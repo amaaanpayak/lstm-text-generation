@@ -1,0 +1,24 @@
+Example 1
+Input : To be, or not to be, that is the question
+Output:  to be or not to be that is the question sick and they all be the blood of the great worthy controverse of i could grey he s heart and sound and may send him the french and my country s hat heart is but that was the truth i give me their engenter of his beauty s great captain and with this gallia did answer these thou art of the princes l
+--------------------------------------------------------------------------------
+
+Example 2
+Input : All the world's a stage
+Output:                   all the worlds a stage hath heard that are the heart of syracusian one was as in my lover the prince what say go out little was the kingdom to be strange grows what i know not not the world shall be the commonish remains not so sicinius which is not in fire to stay the hearts of new beauty s legar i must give thee thou m
+--------------------------------------------------------------------------------
+
+Example 3
+Input : Once upon a midnight dreary
+Output:              once upon a midnight dreary and you in the paper is done more parts of the grands and mark at the care i am a purposes silence is the offer and that so great thrown that acconged our will disain d and say a mind where you take him to a wooners of my were to the starity poins the state of this to somerset but a servical with a
+--------------------------------------------------------------------------------
+
+Example 4
+Input : The king rode swiftly through the forest
+Output: the king rode swiftly through the forest entertainn they say strong for charmian the north that i bid the terms and the dees and person to be find to come but that i have not brothers and hear her hand my sin goneril dogs out so live and was a told of heart sicilius how to attendants if you say they have so as seems content from here at t
+--------------------------------------------------------------------------------
+
+Example 5
+Input : Love looks not with the eyes but with the mind
+Output: love looks not with the eyes but with the mind i am given honest of the treasure of men and shoets not my soul and go so in the battle nor thy days and the duke s slover in his and second sweet false better than s father and shall be plain then rooter cornwall like should have all my body lear no one of the beas by this must be so look contiful
+--------------------------------------------------------------------------------
